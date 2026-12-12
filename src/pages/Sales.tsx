@@ -568,6 +568,45 @@ export default function Sales() {
         if (grossError) throw new Error(`Error registrando ingreso bruto: ${grossError.message}`);
       }
 
+      // ── Auto-print cover + comprobante ──
+      // Se envía antes de la boleta: la venta ya está guardada y cada espera de red
+      // adicional hace que Chrome bloquee RawBT en las tablets.
+      // Kiosk flow: every completed POS sale must print immediately.
+      // The printer label is kept only for audit/config; Chrome kiosk uses the default printer.
+      const shouldAutoPrint = true;
+      
+      if (shouldAutoPrint) {
+        const receiptData: ReceiptData = {
+          saleNumber,
+          venueName: venue?.name || "Venue",
+          posName: posTerminals.find(p => p.id === selectedPosId)?.name || "POS",
+          dateTime: new Date().toLocaleString("es-CL", { timeZone: "America/Santiago" }),
+          items: cartItemsForQR,
+          total: totalAmount,
+          paymentMethod: dbPaymentMethod,
+          jornadaName: activeJornadaName,
+          jornadaNumber: activeJornadaNumber,
+        };
+        // Fire-and-forget with toast feedback
+        autoPrintReceipt(receiptData, sale.id).then((result) => {
+          if (result.success) {
+            toast.success("Impresión abierta; verifica el papel", { duration: 2000 });
+          } else {
+            toast.error(`Impresión falló: ${result.error}`, {
+              action: {
+                label: "Reintentar",
+                onClick: () => reprintLast(),
+              },
+            });
+          }
+        }).catch((printErr) => {
+          console.error("[Sales] autoPrintReceipt error:", printErr);
+          toast.error("Error de impresión", {
+            action: { label: "Reintentar", onClick: () => reprintLast() },
+          });
+        });
+      }
+
       // DECISIÓN: Boleta SOLO para pagos en efectivo.
       // Card = proveedor externo (voucher POS), Stockia solo registra venta.
       let receiptStatus: "issued" | "pending" | "failed" | "skipped" | "paid_external" = "skipped";
@@ -605,44 +644,6 @@ export default function Sales() {
       clearCartStore();
       setPaymentMethod(null);
       fetchRecentSales();
-
-
-      // ── Auto-print receipt + QR ──
-      // Kiosk flow: every completed POS sale must print immediately.
-      // The printer label is kept only for audit/config; Chrome kiosk uses the default printer.
-      const shouldAutoPrint = true;
-      
-      if (shouldAutoPrint) {
-        const receiptData: ReceiptData = {
-          saleNumber,
-          venueName: venue?.name || "Venue",
-          posName: currentPos?.name || "POS",
-          dateTime: new Date().toLocaleString("es-CL", { timeZone: "America/Santiago" }),
-          items: cartItemsForQR,
-          total: totalAmount,
-          paymentMethod: dbPaymentMethod,
-          jornadaName: activeJornadaName,
-          jornadaNumber: activeJornadaNumber,
-        };
-        // Fire-and-forget with toast feedback
-        autoPrintReceipt(receiptData, sale.id).then((result) => {
-          if (result.success) {
-            toast.success("Impresión abierta; verifica el papel", { duration: 2000 });
-          } else {
-            toast.error(`Impresión falló: ${result.error}`, {
-              action: {
-                label: "Reintentar",
-                onClick: () => reprintLast(),
-              },
-            });
-          }
-        }).catch((printErr) => {
-          console.error("[Sales] autoPrintReceipt error:", printErr);
-          toast.error("Error de impresión", {
-            action: { label: "Reintentar", onClick: () => reprintLast() },
-          });
-        });
-      }
     } catch (error: any) {
       toast.error(error.message || "Error al procesar la venta");
     } finally {

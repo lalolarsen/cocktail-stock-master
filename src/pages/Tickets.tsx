@@ -446,20 +446,8 @@ export default function Tickets() {
       };
       if (!result.success) throw new Error(result.error || "Error al procesar venta");
 
-      // Gross income
-      const { data: session } = await supabase.auth.getSession();
-      if (session.session?.user) {
-        await supabase.from("gross_income_entries").insert({
-          venue_id: "00000000-0000-0000-0000-000000000000",
-          source_type: "ticket",
-          source_id: result.ticket_sale_id,
-          amount: result.total!,
-          description: `Entrada ${result.ticket_number}`,
-          jornada_id: activeJornadaId,
-          created_by: session.session.user.id,
-        });
-      }
-
+      // El cover se envía apenas la venta queda guardada: cada espera de red antes de
+      // imprimir hace que Chrome bloquee RawBT en las tablets.
       const sale: SaleResult = {
         ticket_sale_id: result.ticket_sale_id!,
         ticket_number: result.ticket_number!,

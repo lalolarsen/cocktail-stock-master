@@ -8,3 +8,4 @@
 - PC printing uses one serialized iframe job per sale, keeps the document alive until afterprint, and does not claim paper delivery; why: overlapping dialogs and early frame removal lose covers.
 - Alcohol Android printing sends both sale pieces in one RawBT intent before asynchronous audit, and failed attempts retain independent retries; why: network waits lose Chrome activation and a single fallback can hide earlier pending sales.
 - Reprints must register successfully before invoking printing; an authorized blocked intent uses the manual fallback without a second registration, because issuing paper before authorization bypasses the one-time limit.
+- Sales and ticket checkout invoke printing right after the sale is saved, before document issuance or other bookkeeping requests; why: each extra network wait before the RawBT intent lets Chrome's tap activation expire on tablets.
