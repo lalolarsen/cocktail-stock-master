@@ -27,6 +27,7 @@ export type Database = {
           venue_id: string
           worker_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           ended_at?: string | null
@@ -63,6 +64,7 @@ export type Database = {
           target_worker_id: string | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           action: string
           admin_id: string
@@ -115,6 +117,7 @@ export type Database = {
           user_id: string | null
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           created_at?: string
@@ -154,6 +157,7 @@ export type Database = {
           user_id: string | null
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error_message: string
@@ -191,6 +195,7 @@ export type Database = {
           updated_at: string
           value: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           name: string
@@ -225,6 +230,7 @@ export type Database = {
           variance_qty: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           admin_decision?: string
           admin_decision_at?: string | null
@@ -306,6 +312,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           closing_cash?: number | null
           created_at?: string
@@ -353,6 +360,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           price_backpack?: number | null
           price_garment?: number | null
@@ -387,6 +395,7 @@ export type Database = {
           unit_price: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           garment_count?: number
@@ -436,6 +445,7 @@ export type Database = {
           addon_id: string
           cocktail_id: string
         }
+        ComputedFields: never
         Insert: {
           addon_id: string
           cocktail_id: string
@@ -472,6 +482,7 @@ export type Database = {
           quantity: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           cocktail_id: string
           created_at?: string | null
@@ -527,6 +538,7 @@ export type Database = {
           venue_id: string
           waste_ml_per_serving: number | null
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string | null
@@ -573,6 +585,7 @@ export type Database = {
           used_count: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           code?: string
           created_at?: string
@@ -634,6 +647,7 @@ export type Database = {
           sale_id: string | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           courtesy_id?: string | null
           id?: string
@@ -708,6 +722,7 @@ export type Database = {
           user_role: string | null
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           event_type: string
@@ -745,6 +760,7 @@ export type Database = {
           updated_by: string | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           is_enabled?: boolean
@@ -781,6 +797,7 @@ export type Database = {
           to_enabled: boolean
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           changed_at?: string
           changed_by?: string | null
@@ -819,6 +836,7 @@ export type Database = {
           table_name: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           deleted_rows: number
           developer_user_id: string
@@ -858,6 +876,7 @@ export type Database = {
           status: string
           template_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error_message?: string | null
@@ -890,6 +909,7 @@ export type Database = {
           transactional_email_ttl_minutes: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auth_email_ttl_minutes?: number
           batch_size?: number
@@ -918,6 +938,7 @@ export type Database = {
           token: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -944,6 +965,7 @@ export type Database = {
           purchase_id: string
           vat_amount: number
         }
+        ComputedFields: never
         Insert: {
           amount_net?: number
           created_at?: string
@@ -991,6 +1013,7 @@ export type Database = {
           tax_type: string | null
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           category?: string | null
@@ -1069,6 +1092,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           applied_at?: string | null
           applied_by?: string | null
@@ -1153,6 +1177,7 @@ export type Database = {
           quantity: number
           recipe_snapshot: Json | null
         }
+        ComputedFields: never
         Insert: {
           batch_id: string
           cocktail_id?: string | null
@@ -1208,6 +1233,7 @@ export type Database = {
           updated_at: string | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           enabled?: boolean
@@ -1242,6 +1268,7 @@ export type Database = {
           key: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           default_enabled?: boolean
@@ -1270,6 +1297,7 @@ export type Database = {
           source_type: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -1326,6 +1354,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           active_provider?: string
           config?: Json | null
@@ -1366,6 +1395,7 @@ export type Database = {
           reason: string | null
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor_source: string
@@ -1415,6 +1445,7 @@ export type Database = {
           jornada_id: string
           location_id: string
         }
+        ComputedFields: never
         Insert: {
           bartender_1_id: string
           bartender_2_id: string
@@ -1488,6 +1519,7 @@ export type Database = {
           pos_id: string
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           bartender_name?: string | null
           cash_sales_total?: number
@@ -1554,6 +1586,7 @@ export type Database = {
           pos_id: string
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -1605,6 +1638,7 @@ export type Database = {
           updated_at: string
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           default_amount?: number
@@ -1648,6 +1682,7 @@ export type Database = {
           updated_at: string
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           auto_close_enabled?: boolean
           cash_opening_mode?: string
@@ -1686,6 +1721,7 @@ export type Database = {
           id: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           activo?: boolean
           created_at?: string
@@ -1728,7 +1764,7 @@ export type Database = {
           counted_cash: number | null
           created_at: string
           expected_cash: number | null
-          expenses_by_type: Json
+          expenses_by_type: NonNullable<Json>
           expenses_total: number
           gross_margin: number | null
           gross_margin_pct: number | null
@@ -1741,7 +1777,7 @@ export type Database = {
           opening_cash: number | null
           pos_id: string | null
           pos_type: string | null
-          sales_by_payment: Json
+          sales_by_payment: NonNullable<Json>
           tokens_cancelled_count: number | null
           tokens_expired_count: number | null
           tokens_issued_count: number | null
@@ -1750,6 +1786,7 @@ export type Database = {
           transactions_count: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           cancelled_sales_total?: number
           cancelled_transactions_count?: number
@@ -1763,7 +1800,7 @@ export type Database = {
           counted_cash?: number | null
           created_at?: string
           expected_cash?: number | null
-          expenses_by_type?: Json
+          expenses_by_type?: NonNullable<Json>
           expenses_total?: number
           gross_margin?: number | null
           gross_margin_pct?: number | null
@@ -1776,7 +1813,7 @@ export type Database = {
           opening_cash?: number | null
           pos_id?: string | null
           pos_type?: string | null
-          sales_by_payment?: Json
+          sales_by_payment?: NonNullable<Json>
           tokens_cancelled_count?: number | null
           tokens_expired_count?: number | null
           tokens_issued_count?: number | null
@@ -1798,7 +1835,7 @@ export type Database = {
           counted_cash?: number | null
           created_at?: string
           expected_cash?: number | null
-          expenses_by_type?: Json
+          expenses_by_type?: NonNullable<Json>
           expenses_total?: number
           gross_margin?: number | null
           gross_margin_pct?: number | null
@@ -1811,7 +1848,7 @@ export type Database = {
           opening_cash?: number | null
           pos_id?: string | null
           pos_type?: string | null
-          sales_by_payment?: Json
+          sales_by_payment?: NonNullable<Json>
           tokens_cancelled_count?: number | null
           tokens_expired_count?: number | null
           tokens_issued_count?: number | null
@@ -1862,6 +1899,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -1913,6 +1951,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           closed_by_user_id?: string | null
           created_at?: string
@@ -1977,6 +2016,7 @@ export type Database = {
           times_used: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           confidence?: number
           created_at?: string
@@ -2031,6 +2071,7 @@ export type Database = {
           user_agent: string | null
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           attempted_at?: string
           failure_reason?: string | null
@@ -2071,6 +2112,7 @@ export type Database = {
           user_id: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           ip_address?: string | null
@@ -2121,6 +2163,7 @@ export type Database = {
           status: string
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email_subject?: string | null
@@ -2183,6 +2226,7 @@ export type Database = {
           venue_id: string | null
           worker_id: string
         }
+        ComputedFields: never
         Insert: {
           channel?: string
           created_at?: string
@@ -2231,6 +2275,7 @@ export type Database = {
           reason: string | null
           related_token_id: string | null
         }
+        ComputedFields: never
         Insert: {
           actor_user_id: string
           after_ml: number
@@ -2283,6 +2328,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -2359,6 +2405,7 @@ export type Database = {
           vat_rate: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           category: string
@@ -2418,6 +2465,7 @@ export type Database = {
           unit_price: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           cocktail_id?: string | null
           created_at?: string
@@ -2504,6 +2552,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           cogs_total?: number
           created_at?: string
@@ -2591,6 +2640,7 @@ export type Database = {
           theoretical_consumption: Json | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           bar_location_id?: string | null
           bartender_id: string
@@ -2684,6 +2734,7 @@ export type Database = {
           token: string
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           bar_location_id?: string | null
           cover_cocktail_id?: string | null
@@ -2789,6 +2840,7 @@ export type Database = {
           venue_id: string | null
           zone: string | null
         }
+        ComputedFields: never
         Insert: {
           auto_print_enabled?: boolean
           auto_redeem?: boolean
@@ -2860,7 +2912,7 @@ export type Database = {
           job_type: string
           jornada_id: string | null
           kind: string
-          payload: Json
+          payload: NonNullable<Json>
           pickup_token_id: string | null
           pos_id: string | null
           print_status: string
@@ -2873,6 +2925,7 @@ export type Database = {
           user_name: string | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           created_at?: string
@@ -2881,7 +2934,7 @@ export type Database = {
           job_type?: string
           jornada_id?: string | null
           kind?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           pickup_token_id?: string | null
           pos_id?: string | null
           print_status?: string
@@ -2902,7 +2955,7 @@ export type Database = {
           job_type?: string
           jornada_id?: string | null
           kind?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           pickup_token_id?: string | null
           pos_id?: string | null
           print_status?: string
@@ -2959,6 +3012,7 @@ export type Database = {
           updated_at: string | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           description?: string | null
@@ -3004,6 +3058,7 @@ export type Database = {
           usage_count: number | null
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -3059,6 +3114,7 @@ export type Database = {
           updated_at: string | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           capacity_ml?: number | null
           category: Database["public"]["Enums"]["product_category"]
@@ -3118,6 +3174,7 @@ export type Database = {
           rut_code: string | null
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           email: string
@@ -3167,6 +3224,7 @@ export type Database = {
           raw_product_name: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           confidence_score?: number | null
           created_at?: string | null
@@ -3228,6 +3286,7 @@ export type Database = {
           updated_at: string
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           audit_trail?: Json | null
           confirmed_at?: string | null
@@ -3301,6 +3360,7 @@ export type Database = {
           purchase_document_id: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           created_at?: string
@@ -3331,7 +3391,7 @@ export type Database = {
       }
       purchase_import_drafts: {
         Row: {
-          computed_lines: Json
+          computed_lines: NonNullable<Json>
           created_at: string
           discount_mode: string | null
           document_date: string | null
@@ -3349,8 +3409,9 @@ export type Database = {
           user_id: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
-          computed_lines?: Json
+          computed_lines?: NonNullable<Json>
           created_at?: string
           discount_mode?: string | null
           document_date?: string | null
@@ -3369,7 +3430,7 @@ export type Database = {
           venue_id: string
         }
         Update: {
-          computed_lines?: Json
+          computed_lines?: NonNullable<Json>
           created_at?: string
           discount_mode?: string | null
           document_date?: string | null
@@ -3428,6 +3489,7 @@ export type Database = {
           unit_price_net: number | null
           units_real: number
         }
+        ComputedFields: never
         Insert: {
           classification?: string
           cost_unit_net?: number
@@ -3500,6 +3562,7 @@ export type Database = {
           tax_label: string
           tax_type: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -3554,6 +3617,7 @@ export type Database = {
           vat_amount: number | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -3657,6 +3721,7 @@ export type Database = {
           tax_ila_vin: number | null
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           classification?: string | null
           confirmed_quantity?: number | null
@@ -3753,6 +3818,7 @@ export type Database = {
           purchase_id: string
           units_real: number
         }
+        ComputedFields: never
         Insert: {
           cost_unit_net: number
           created_at?: string
@@ -3805,6 +3871,7 @@ export type Database = {
           vat_credit: number | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           confirmed_at?: string | null
           confirmed_by?: string | null
@@ -3871,6 +3938,7 @@ export type Database = {
           to_location_id: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -3933,6 +4001,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           applied_at?: string | null
           created_at?: string
@@ -3991,6 +4060,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -4057,6 +4127,7 @@ export type Database = {
           sort_order: number
           table_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           danger_level?: number
@@ -4086,6 +4157,7 @@ export type Database = {
           price_modifier: number
           sale_item_id: string
         }
+        ComputedFields: never
         Insert: {
           addon_id?: string | null
           addon_name: string
@@ -4130,6 +4202,7 @@ export type Database = {
           unit_price: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           cocktail_id: string
           created_at?: string | null
@@ -4195,6 +4268,7 @@ export type Database = {
           vat_rate: number | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           bar_location_id?: string | null
           created_at?: string | null
@@ -4286,6 +4360,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           document_type?: Database["public"]["Enums"]["document_type"]
@@ -4353,6 +4428,7 @@ export type Database = {
           real_qty: number
           theoretical: number
         }
+        ComputedFields: never
         Insert: {
           alerted?: boolean
           count_id: string
@@ -4406,6 +4482,7 @@ export type Database = {
           user_id: string | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           alerted_lines?: number
           created_at?: string
@@ -4472,6 +4549,7 @@ export type Database = {
           venue_id: string
           view_type: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           external_path?: string | null
@@ -4523,6 +4601,7 @@ export type Database = {
           rate_pct: number
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           code?: string | null
           created_at?: string
@@ -4564,6 +4643,7 @@ export type Database = {
           product_id: string | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           alert_type?: string
           created_at?: string | null
@@ -4618,6 +4698,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -4671,12 +4752,13 @@ export type Database = {
           invalid_count: number
           row_count: number
           status: string
-          summary_json: Json
+          summary_json: NonNullable<Json>
           uploaded_at: string
           uploaded_by: string
           valid_count: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           approved_at?: string | null
           approved_by?: string | null
@@ -4687,7 +4769,7 @@ export type Database = {
           invalid_count?: number
           row_count?: number
           status?: string
-          summary_json?: Json
+          summary_json?: NonNullable<Json>
           uploaded_at?: string
           uploaded_by: string
           valid_count?: number
@@ -4703,7 +4785,7 @@ export type Database = {
           invalid_count?: number
           row_count?: number
           status?: string
-          summary_json?: Json
+          summary_json?: NonNullable<Json>
           uploaded_at?: string
           uploaded_by?: string
           valid_count?: number
@@ -4734,7 +4816,7 @@ export type Database = {
           product_name_excel: string | null
           product_name_matched: string | null
           quantity: number | null
-          raw_data: Json
+          raw_data: NonNullable<Json>
           row_index: number
           stock_real: number | null
           stock_teorico: number | null
@@ -4742,6 +4824,7 @@ export type Database = {
           unidad_detectada: string | null
           unit_cost: number | null
         }
+        ComputedFields: never
         Insert: {
           batch_id: string
           computed_base_qty?: number | null
@@ -4756,7 +4839,7 @@ export type Database = {
           product_name_excel?: string | null
           product_name_matched?: string | null
           quantity?: number | null
-          raw_data?: Json
+          raw_data?: NonNullable<Json>
           row_index: number
           stock_real?: number | null
           stock_teorico?: number | null
@@ -4778,7 +4861,7 @@ export type Database = {
           product_name_excel?: string | null
           product_name_matched?: string | null
           quantity?: number | null
-          raw_data?: Json
+          raw_data?: NonNullable<Json>
           row_index?: number
           stock_real?: number | null
           stock_teorico?: number | null
@@ -4818,6 +4901,7 @@ export type Database = {
           total_vat: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by: string
@@ -4880,6 +4964,7 @@ export type Database = {
           vat_unit: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           batch_id: string
           created_at?: string
@@ -4960,6 +5045,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -5012,6 +5098,7 @@ export type Database = {
           updated_at: string
           venue_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -5054,6 +5141,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           expires_at: string
@@ -5127,6 +5215,7 @@ export type Database = {
           vat_amount: number | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           from_location_id?: string | null
@@ -5240,6 +5329,7 @@ export type Database = {
           product_id: string | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           confidence_score?: number | null
           created_at?: string | null
@@ -5284,6 +5374,7 @@ export type Database = {
           transfer_id: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -5335,6 +5426,7 @@ export type Database = {
           transferred_by: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           from_location_id: string
@@ -5403,6 +5495,7 @@ export type Database = {
           updated_at: string | null
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           confidence?: number | null
           created_at?: string | null
@@ -5460,6 +5553,7 @@ export type Database = {
           metadata: Json | null
           reason: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -5487,6 +5581,7 @@ export type Database = {
           unit_price: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -5544,6 +5639,7 @@ export type Database = {
           total: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -5608,6 +5704,7 @@ export type Database = {
           ticket_type_id: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           cocktail_id: string
           created_at?: string
@@ -5660,6 +5757,7 @@ export type Database = {
           price: number
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           cover_cocktail_id?: string | null
           cover_quantity?: number | null
@@ -5705,6 +5803,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -5725,6 +5824,7 @@ export type Database = {
           user_id: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -5756,6 +5856,7 @@ export type Database = {
           updated_at: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           enabled: boolean
           flag_key: string
@@ -5802,6 +5903,7 @@ export type Database = {
           trial_ends_at: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -5849,6 +5951,7 @@ export type Database = {
           venue_id: string
           void_request_id: string
         }
+        ComputedFields: never
         Insert: {
           approved_by?: string | null
           created_at?: string
@@ -5930,6 +6033,7 @@ export type Database = {
           status: Database["public"]["Enums"]["void_request_status"]
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           executed_at?: string | null
           execution_mode?:
@@ -6019,6 +6123,7 @@ export type Database = {
           unit_type: string
           venue_id: string
         }
+        ComputedFields: never
         Insert: {
           approved_at?: string | null
           approved_by_user_id?: string | null
@@ -6100,6 +6205,7 @@ export type Database = {
           venue_id: string | null
           worker_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -6230,7 +6336,10 @@ export type Database = {
         Returns: Json
       }
       check_venue_limits: { Args: { p_venue_id: string }; Returns: Json }
-      clean_berlin_demo_data: { Args: never; Returns: Json }
+      clean_berlin_demo_data: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
       close_jornada_manual: {
         Args: {
           p_cash_closings?: Json
@@ -6285,9 +6394,9 @@ export type Database = {
         Returns: Json
       }
       dev_clean_venue_data: { Args: { p_venue_id: string }; Returns: Json }
-      dev_expire_old_tokens: { Args: never; Returns: Json }
+      dev_expire_old_tokens: { Args: Record<PropertyKey, never>; Returns: Json }
       dev_get_all_tables: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           table_name: string
         }[]
@@ -6350,7 +6459,10 @@ export type Database = {
         Args: { p_void_request_id: string }
         Returns: undefined
       }
-      factory_reset_non_demo: { Args: never; Returns: Json }
+      factory_reset_non_demo: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
       force_close_jornada: {
         Args: { p_jornada_id: string; p_reason: string }
         Returns: Json
@@ -6360,16 +6472,22 @@ export type Database = {
         Returns: undefined
       }
       generate_pickup_token: { Args: { p_sale_id: string }; Returns: Json }
-      generate_product_code: { Args: never; Returns: string }
-      generate_qr_token: { Args: never; Returns: string }
+      generate_product_code: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
+      generate_qr_token: { Args: Record<PropertyKey, never>; Returns: string }
       generate_sale_number: { Args: { p_pos_prefix?: string }; Returns: string }
-      generate_ticket_number: { Args: never; Returns: string }
-      get_active_jornada: { Args: never; Returns: string }
+      generate_ticket_number: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
+      get_active_jornada: { Args: Record<PropertyKey, never>; Returns: string }
       get_active_jornada_for_venue: {
         Args: { p_venue_id: string }
         Returns: string
       }
-      get_berlin_venue_id: { Args: never; Returns: string }
+      get_berlin_venue_id: { Args: Record<PropertyKey, never>; Returns: string }
       get_cost_of_sales_by_date_range: {
         Args: { p_from_date: string; p_to_date: string }
         Returns: {
@@ -6445,7 +6563,7 @@ export type Database = {
         }[]
       }
       get_locked_workers: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           failed_count: number
           full_name: string
@@ -6481,7 +6599,7 @@ export type Database = {
           total_sales: number
         }[]
       }
-      get_open_jornada: { Args: never; Returns: Json }
+      get_open_jornada: { Args: Record<PropertyKey, never>; Returns: Json }
       get_qz_secret: { Args: { secret_name: string }; Returns: string }
       get_realtime_inventory_snapshot: {
         Args: { p_venue_id: string }
@@ -6519,7 +6637,7 @@ export type Database = {
         Args: { p_role: string; p_venue_id: string }
         Returns: Json
       }
-      get_user_venue_id: { Args: never; Returns: string }
+      get_user_venue_id: { Args: Record<PropertyKey, never>; Returns: string }
       get_venue_flags: {
         Args: { p_venue_id: string }
         Returns: {
@@ -6553,7 +6671,10 @@ export type Database = {
         }
         Returns: boolean
       }
-      initialize_warehouse_stock: { Args: never; Returns: undefined }
+      initialize_warehouse_stock: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       inspect_jornada_payment_methods: {
         Args: { p_jornada_id: string }
         Returns: Json
@@ -6667,7 +6788,7 @@ export type Database = {
         }
         Returns: string
       }
-      migrate_stock_to_lots: { Args: never; Returns: Json }
+      migrate_stock_to_lots: { Args: Record<PropertyKey, never>; Returns: Json }
       normalize_invoice_text: { Args: { input_text: string }; Returns: string }
       open_jornada_manual: {
         Args: { p_cash_amounts?: Json; p_nombre?: string }
@@ -6733,7 +6854,7 @@ export type Database = {
         Args: { p_notes?: string; p_reason: string; p_sale_id: string }
         Returns: string
       }
-      reset_demo_data: { Args: never; Returns: Json }
+      reset_demo_data: { Args: Record<PropertyKey, never>; Returns: Json }
       reset_venue_data: {
         Args: { p_keep_user_ids?: string[]; p_venue_id: string }
         Returns: Json
@@ -6763,7 +6884,7 @@ export type Database = {
         Args: { p_rows: Json; p_venue_id: string }
         Returns: Json
       }
-      seed_demo_data: { Args: never; Returns: Json }
+      seed_demo_data: { Args: Record<PropertyKey, never>; Returns: Json }
       set_inventory_freeze_mode: {
         Args: { p_enabled: boolean; p_venue_id?: string }
         Returns: undefined
